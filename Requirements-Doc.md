@@ -7,5 +7,9 @@ This application aims to download images based on a criteria-set from a platform
 1. Successfully download an image from reddit r/memes and store it
 
 ## MVP
+1. Successfully download an image from reddit r/memes and store it
+2. Upload the images downloaded to selected social media platform (Instagram)
+3. Use an image processing model to come up with hashtags to add in image description
+
 ## Phase 0
 ## Phase 1
